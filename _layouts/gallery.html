@@ -26,7 +26,8 @@ layout: default
   <div class="container">
     <div class="filter-tabs" role="tablist" aria-label="Gallery categories">
       <button class="active" type="button" data-filter="all">All</button>
-      <button type="button" data-filter="snow">Mountains &amp; Canyons</button>
+      <button type="button" data-filter="snow">Mountains</button>
+      <button type="button" data-filter="canyon">Canyons</button>
       <button type="button" data-filter="plateau">Grasslands</button>
       <button type="button" data-filter="lake">Lake &amp; Sea</button>
       <button type="button" data-filter="urban">Urban Landscapes</button>
@@ -35,8 +36,8 @@ layout: default
 
     <section class="gallery-category" data-category-section="snow">
       <div class="gallery-category-heading">
-        <p class="section-kicker">Mountains &amp; Canyons</p>
-        <h2>Mountains &amp; Canyons</h2>
+        <p class="section-kicker">Mountains</p>
+        <h2>Mountains</h2>
       </div>
       <div class="gallery-grid">
         <figure class="gallery-card" data-category="snow">
@@ -75,13 +76,28 @@ layout: default
           </button>
           <figcaption><strong>Reinebringen / 雷纳布林根</strong><span>Lofoten, Norway</span></figcaption>
         </figure>
-        <figure class="gallery-card" data-category="snow">
+      </div>
+    </section>
+
+    <section class="gallery-category" data-category-section="canyon">
+      <div class="gallery-category-heading">
+        <p class="section-kicker">Canyons</p>
+        <h2>Canyons</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card" data-category="canyon">
           <button type="button" class="gallery-open" data-full="{{ '/images/htx.png' | relative_url }}" data-title="Tiger Leaping Gorge / &#34382;&#36339;&#23777;" data-place="Yunnan, China">
             <img src="{{ '/images/htx.png' | relative_url }}" alt="Tiger Leaping Gorge">
           </button>
           <figcaption><strong>Tiger Leaping Gorge / &#34382;&#36339;&#23777;</strong><span>Yunnan, China</span></figcaption>
         </figure>
-        <figure class="gallery-card" data-category="snow">
+        <figure class="gallery-card" data-category="canyon">
+          <button type="button" class="gallery-open" data-full="{{ '/images/zgn.png' | relative_url }}" data-title="Zhagana / &#25166;&#23573;&#37027;" data-place="Gannan, China">
+            <img src="{{ '/images/zgn.png' | relative_url }}" alt="Zhagana in Gannan">
+          </button>
+          <figcaption><strong>Zhagana / &#25166;&#23573;&#37027;</strong><span>Gannan, China</span></figcaption>
+        </figure>
+        <figure class="gallery-card" data-category="canyon">
           <button type="button" class="gallery-open" data-full="{{ '/images/ronda.jpg' | relative_url }}" data-title="Ronda / 龙达" data-place="Andalusia, Spain">
             <img src="{{ '/images/ronda.jpg' | relative_url }}" alt="Puente Nuevo and El Tajo gorge in Ronda, Spain">
           </button>
@@ -113,12 +129,6 @@ layout: default
             <img src="{{ '/images/kalajun2.png' | relative_url }}" alt="Kalajun Grassland in Ili">
           </button>
           <figcaption><strong>Kalajun Grassland / &#21888;&#25289;&#23803;&#33609;&#21407;</strong><span>Ili, Xinjiang, China</span></figcaption>
-        </figure>
-        <figure class="gallery-card" data-category="plateau">
-          <button type="button" class="gallery-open" data-full="{{ '/images/zgn.png' | relative_url }}" data-title="Zhagana / &#25166;&#23573;&#37027;" data-place="Gannan, China">
-            <img src="{{ '/images/zgn.png' | relative_url }}" alt="Zhagana in Gannan">
-          </button>
-          <figcaption><strong>Zhagana / &#25166;&#23573;&#37027;</strong><span>Gannan, China</span></figcaption>
         </figure>
       </div>
     </section>
