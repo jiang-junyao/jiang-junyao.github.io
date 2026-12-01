@@ -1112,3 +1112,84 @@ body:has(.gallery-hero) .lightbox-caption span {
     grid-template-columns: 1fr;
   }
 }
+
+/* Light theme (Dec 2026): overrides the dark palette above; delete this block to go back */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f5f8fb;
+  --panel: #ffffff;
+  --panel-strong: #ffffff;
+  --line: #e3e8ef;
+  --line-strong: #c9d4e3;
+  --text: #1e2a3a;
+  --muted: #5b6b7f;
+  --soft: #3a4757;
+  --cyan: #3a68ae;
+  --blue: #5c5d9e;
+  --ice: #1e2a3a;
+  --shadow: 0 6px 24px rgba(30, 42, 58, 0.06);
+  color-scheme: light;
+}
+
+body {
+  background: linear-gradient(180deg, #f2f6fb 0, #ffffff 640px);
+}
+
+.site-atmosphere { display: none; }
+.site-header { background: rgba(255, 255, 255, 0.9); }
+.brand-mark {
+  background: linear-gradient(135deg, #4fa6a6, #3a68ae 55%, #5c5d9e);
+  box-shadow: none;
+  border-color: transparent;
+}
+.nav-links a:hover,
+.nav-links a[aria-current="page"] { background: rgba(58, 104, 174, 0.08); }
+.nav-toggle { background: #ffffff; }
+
+.hero-lede, .page-hero p, .gallery-hero p { color: var(--soft); }
+
+.profile-links a { background: #ffffff; }
+.profile-links a:hover { color: #ffffff; background: var(--cyan); }
+.button.primary { background: var(--cyan); color: #ffffff; }
+.button.secondary { background: #ffffff; }
+
+.signal-panel,
+.gallery-quote,
+.interest-grid article,
+.detail-grid article,
+.tri-grid article,
+.publication-card,
+.timeline-item,
+.research-visual figure,
+.text-panel { background: #ffffff; }
+
+.metric-grid div { background: var(--bg-2); }
+.publication-media { background: #ffffff; border-right: 1px solid var(--line); }
+.pub-badge { background: rgba(255, 255, 255, 0.94); }
+.pub-note { color: #2e7f7e; }
+.pub-keywords { color: var(--muted); }
+.publication-simple-list { background: #ffffff; }
+.publication-simple-list em { color: var(--text); }
+
+.timeline::before { background: linear-gradient(var(--cyan), rgba(58, 104, 174, 0.08)); }
+.timeline-item::before { box-shadow: none; }
+.tag { color: #ffffff; }
+.tag.paper { background: #3a68ae; }
+.tag.method { background: #5c5d9e; }
+.tag.idea { background: #4fa6a6; }
+.tag.travel { background: #4fa6a6; }
+.tag.life { background: #7f8fa6; }
+
+.gallery-hero {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.35)),
+    url("../../images/meili.jpg") center 42% / cover no-repeat;
+}
+.gallery-statement h2 { color: var(--text); }
+.filter-tabs button { background: #ffffff; }
+.filter-tabs button:hover,
+.filter-tabs button.active { color: #ffffff; background: var(--cyan); }
+.gallery-card { background: #ffffff; }
+
+.site-footer { background: var(--bg-2); }
+.nav-links { background: #ffffff; }
